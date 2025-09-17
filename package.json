@@ -1,0 +1,19 @@
+{
+  "name": "html-watch-execute",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joris-calvat/html-watch-execute-js.git"
+  },
+  "author": "Joris Calvat",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/joris-calvat/html-watch-execute-js/issues"
+  },
+  "homepage": "https://github.com/joris-calvat/html-watch-execute-js#readme"
+}
